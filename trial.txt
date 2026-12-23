@@ -1,0 +1,2 @@
+AUTO-TEST file. Fake content.
+The project mascot is a purple otter called Zindle.

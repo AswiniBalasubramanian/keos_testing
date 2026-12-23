@@ -1,0 +1,78 @@
+{"at":"2026-12-22","run":"disc","path":"/api/conversations"}
+{"at":"2026-12-22T13:31:23.798Z","run":"c1","path":"/api/conversations"}
+{"at":"2026-12-22T13:34:47.158Z","run":"j2","path":"/api/conversations"}
+{"at":"2026-12-22T14:49:05.097Z","run":"j4","path":"/api/conversations"}
+{"at":"2026-12-22T14:54:54.591Z","run":"m2","path":"/api/conversations"}
+{"at":"2026-12-22T14:55:05.016Z","run":"m4","path":"/api/conversations"}
+{"at":"2026-12-22T14:55:48.725Z","run":"m3","path":"/api/conversations"}
+{"at":"2026-12-22T14:56:52.197Z","run":"m1","path":"/api/conversations"}
+{"at":"2026-12-22T14:56:53.588Z","run":"m2","path":"/api/conversations"}
+{"at":"2026-12-22T14:57:24.068Z","run":"m1","path":"ws agent:send"}
+{"at":"2026-12-22T14:57:26.989Z","run":"m3","path":"ws agent:send"}
+{"at":"2026-12-22T14:57:32.172Z","run":"m2","path":"/api/conversations"}
+{"at":"2026-12-22T14:57:37.128Z","run":"m1","path":"ws agent:send"}
+{"at":"2026-12-22T14:57:46.278Z","run":"m3","path":"/api/conversations"}
+{"at":"2026-12-22T14:58:00.875Z","run":"m1","path":"/api/conversations"}
+{"at":"2026-12-22T14:58:39.153Z","run":"m1","path":"/api/conversations"}
+{"at":"2026-12-22T14:59:03.781Z","run":"m1","path":"/api/conversations"}
+{"at":"2026-12-22T14:59:29.906Z","run":"m2","path":"/api/conversations"}
+{"at":"2026-12-22T15:03:16.324Z","run":"n2","path":"/api/conversations"}
+{"at":"2026-12-22T15:03:25.603Z","run":"n3","path":"/api/conversations"}
+{"at":"2026-12-22T15:04:51.249Z","run":"n2","path":"/api/conversations"}
+{"at":"2026-12-22T15:05:28.101Z","run":"n3","path":"/api/conversations"}
+{"at":"2026-12-22T15:06:33.753Z","run":"n1","path":"/api/conversations"}
+{"at":"2026-12-22T15:07:09.976Z","run":"n1","path":"/api/conversations"}
+{"at":"2026-12-22T15:07:39.804Z","run":"n1","path":"/api/conversations"}
+{"at":"2026-12-22T15:08:13.042Z","run":"n1","path":"/api/conversations"}
+{"at":"2026-12-22T15:09:34.466Z","run":"d1","path":"/api/conversations"}
+{"at":"2026-12-22T15:10:51.480Z","run":"d2","path":"/api/conversations"}
+{"at":"2026-12-22T15:12:24.184Z","run":"d3","path":"/api/conversations"}
+{"at":"2026-12-22T15:15:09.840Z","run":"s1","path":"/api/conversations"}
+{"at":"2026-12-22T15:15:10.381Z","run":"s3","path":"/api/conversations"}
+{"at":"2026-12-22T15:15:10.406Z","run":"s2","path":"/api/conversations"}
+{"at":"2026-12-22T15:15:33.262Z","run":"s1","path":"ws agent:send"}
+{"at":"2026-12-22T15:15:36.495Z","run":"s3","path":"ws agent:send"}
+{"at":"2026-12-22T15:15:42.756Z","run":"s1","path":"ws agent:send"}
+{"at":"2026-12-22T15:15:44.117Z","run":"s3","path":"ws agent:send"}
+{"at":"2026-12-22T15:15:50.733Z","run":"s2","path":"/api/conversations"}
+{"at":"2026-12-22T15:15:51.351Z","run":"s1","path":"ws agent:send"}
+{"at":"2026-12-22T15:16:01.749Z","run":"s1","path":"ws agent:send"}
+{"at":"2026-12-22T15:16:11.497Z","run":"s1","path":"ws agent:send"}
+{"at":"2026-12-22T15:16:23.538Z","run":"s1","path":"ws agent:send"}
+{"at":"2026-12-22T15:16:32.648Z","run":"s1","path":"ws agent:send"}
+{"at":"2026-12-22T15:16:53.035Z","run":"s1","path":"ws agent:send"}
+{"at":"2026-12-22T15:17:20.082Z","run":"s1","path":"ws agent:send"}
+{"at":"2026-12-22T15:17:27.831Z","run":"s1","path":"ws agent:send"}
+{"at":"2026-12-22T15:17:50.146Z","run":"s3","path":"/api/conversations"}
+{"at":"2026-12-22T15:17:50.605Z","run":"s1","path":"ws agent:send"}
+{"at":"2026-12-22T15:18:00.967Z","run":"s1","path":"ws agent:send"}
+{"at":"2026-12-22T15:18:36.998Z","run":"s2","path":"/api/conversations"}
+{"at":"2026-12-22T15:18:40.474Z","run":"s1","path":"/api/conversations/9f2d2c16-1cbf-4266-bbc9-936e7988aaa3/attachments"}
+{"at":"2026-12-22T15:18:43.003Z","run":"s1","path":"/api/conversations/9f2d2c16-1cbf-4266-bbc9-936e7988aaa3/attachments"}
+{"at":"2026-12-22T15:18:45.547Z","run":"s1","path":"/api/conversations/9f2d2c16-1cbf-4266-bbc9-936e7988aaa3/attachments"}
+{"at":"2026-12-22T15:19:38.917Z","run":"s4","path":"/api/conversations"}
+{"at":"2026-12-22T15:20:02.224Z","run":"s4","path":"ws agent:send"}
+{"at":"2026-12-22T15:20:10.128Z","run":"s4","path":"ws agent:send"}
+{"at":"2026-12-22T15:20:49.999Z","run":"s1","path":"/api/conversations/9f2d2c16-1cbf-4266-bbc9-936e7988aaa3/attachments"}
+{"at":"2026-12-22T15:20:54.490Z","run":"s1","path":"ws agent:send"}
+{"at":"2026-12-22T15:21:02.202Z","run":"s4","path":"/api/conversations"}
+{"at":"2026-12-22T15:21:08.190Z","run":"s1","path":"/api/conversations/9f2d2c16-1cbf-4266-bbc9-936e7988aaa3/attachments"}
+{"at":"2026-12-22T15:21:10.789Z","run":"s1","path":"/api/conversations/9f2d2c16-1cbf-4266-bbc9-936e7988aaa3/attachments"}
+{"at":"2026-12-22T15:21:15.024Z","run":"s1","path":"/api/conversations/9f2d2c16-1cbf-4266-bbc9-936e7988aaa3/attachments"}
+{"at":"2026-12-22T15:21:18.503Z","run":"s1","path":"ws agent:send"}
+{"at":"2026-12-22T15:22:21.113Z","run":"s1","path":"ws agent:send"}
+{"at":"2026-12-22T15:22:54.751Z","run":"s1","path":"ws agent:send"}
+{"at":"2026-12-22T15:23:08.010Z","run":"s4","path":"ws agent:send"}
+{"at":"2026-12-22T15:23:08.392Z","run":"s1","path":"ws agent:send"}
+{"at":"2026-12-22T15:23:19.327Z","run":"s1","path":"ws agent:send"}
+{"at":"2026-12-22T15:23:30.297Z","run":"s1","path":"ws agent:send"}
+{"at":"2026-12-22T15:23:36.664Z","run":"s4","path":"/api/conversations"}
+{"at":"2026-12-22T15:23:41.576Z","run":"s1","path":"ws agent:send"}
+{"at":"2026-12-22T15:23:52.859Z","run":"s1","path":"ws agent:send"}
+{"at":"2026-12-22T15:24:05.347Z","run":"s1","path":"ws agent:send"}
+{"at":"2026-12-22T15:24:18.128Z","run":"s1","path":"ws agent:send"}
+{"at":"2026-12-22T15:24:30.293Z","run":"s1","path":"ws agent:send"}
+{"at":"2026-12-22T15:24:43.981Z","run":"s1","path":"ws agent:send"}
+{"at":"2026-12-22T15:24:54.641Z","run":"s1","path":"ws agent:send"}
+{"at":"2026-12-22T15:25:02.170Z","run":"s4","path":"/api/conversations"}
+{"at":"2026-12-22T15:27:11.660Z","run":"t1","path":"/api/conversations"}
